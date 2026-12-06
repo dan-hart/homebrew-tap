@@ -7,18 +7,18 @@
 class MomentumCli < Formula
   desc "Command-line companion for Momentum: add, list, complete and sync tasks"
   homepage "https://github.com/dan-hart/momentum"
-  url "https://github.com/dan-hart/momentum/releases/download/v0.4.23/mo-v0.4.23-macos-universal.tar.gz"
-  sha256 "f16817b5fdf4cacb03759766d5bdcfa3992b4559491438fb740b99fc123d4f3d"
+  url "https://github.com/dan-hart/momentum/releases/download/v0.5.0/mo-v0.5.0-macos-universal.tar.gz"
+  sha256 "f62f634a7134e1be21f4b85c8b980e479fbd821e735c736117f1278f4865a066"
   license "GPL-3.0-or-later"
 
   on_linux do
     on_intel do
-      url "https://github.com/dan-hart/momentum/releases/download/v0.4.23/mo-v0.4.23-linux-x86_64.tar.gz"
-      sha256 "296ee347476fdb96ac74fc6e3d13566b8c102e3593f51ff1d62ca28579868841"
+      url "https://github.com/dan-hart/momentum/releases/download/v0.5.0/mo-v0.5.0-linux-x86_64.tar.gz"
+      sha256 "97418916ee4e0a32e936c86e849a78d0a575353bfac76eded41930692543e954"
     end
     on_arm do
-      url "https://github.com/dan-hart/momentum/releases/download/v0.4.23/mo-v0.4.23-linux-aarch64.tar.gz"
-      sha256 "5d047b89b14463fc2d5aa274cae4aafc2a88c9e6b356d258db7c4149bed0d9f0"
+      url "https://github.com/dan-hart/momentum/releases/download/v0.5.0/mo-v0.5.0-linux-aarch64.tar.gz"
+      sha256 "01a818491aafbbf57490d3d1fa636409ccba92d65f1fb1187a89222a27948de2"
     end
   end
 

@@ -1,8 +1,8 @@
 # Rendered by build-aux/release.py homebrew for the dan-hart/homebrew-tap repository.
 # brew install --cask dan-hart/tap/momentum
 cask "momentum" do
-  version "0.4.23"
-  sha256 "4822fb16ad99c3ccab49fd68c71ba989f1a31bf09336f13235ef6f0cac1be52d"
+  version "0.5.0"
+  sha256 "c50ae96589d71e3c1641dbcd773154b0e3387768ec31ae3810ef3ac84d6f9948"
 
   url "https://github.com/dan-hart/momentum/releases/download/v#{version}/Momentum-v#{version}-macos.zip"
   name "Momentum"
